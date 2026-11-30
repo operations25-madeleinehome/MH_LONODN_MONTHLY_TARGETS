@@ -2,6 +2,11 @@
   "months": [
     {
       "year": 2026,
+      "month": 12,
+      "label": "December 2026"
+    },
+    {
+      "year": 2026,
       "month": 11,
       "label": "November 2026"
     },
