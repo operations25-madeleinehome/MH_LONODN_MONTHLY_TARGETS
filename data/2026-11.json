@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:47:38",
+  "generated_at": "2026-12-02T06:31:58",
   "month": 11,
   "year": 2026,
   "month_label": "November 2026",
@@ -10,10 +10,10 @@
     {
       "region": "MH EU",
       "target_revenue": 60507.6,
-      "actual_revenue": 61033.79,
+      "actual_revenue": 61072.88,
       "target_units": 1011,
-      "actual_units": 1084,
-      "projected_revenue": 61033.79
+      "actual_units": 1085,
+      "projected_revenue": 61072.88
     },
     {
       "region": "MH US",
@@ -6638,9 +6638,9 @@
       "region": "MH EU",
       "target_units": 178,
       "target_revenue": 11492.35,
-      "actual_units": 183,
-      "actual_revenue": 11116.49,
-      "projected_revenue": 11116.49,
+      "actual_units": 184,
+      "actual_revenue": 11155.58,
+      "projected_revenue": 11155.58,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -6761,8 +6761,8 @@
           "listing_name": "Hamish Wall Mounted Shelf 24\"",
           "target_units": 2,
           "target_revenue": 71.98,
-          "actual_units": 3,
-          "actual_revenue": 117.27,
+          "actual_units": 4,
+          "actual_revenue": 156.36,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/93/14/32/66/6632149305f9b80df13528d1/MH-ST-370 - 3_4th Right Set.jpg"
         },
         {
