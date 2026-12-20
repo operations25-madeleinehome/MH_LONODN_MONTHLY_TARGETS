@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T13:27:30",
+  "generated_at": "2026-12-20T06:32:22",
   "month": 12,
   "year": 2026,
   "month_label": "December 2026",
-  "days_elapsed": 19,
-  "days_completed": 18,
+  "days_elapsed": 20,
+  "days_completed": 19,
   "days_in_month": 31,
   "regions": [
     {
@@ -13,7 +13,7 @@
       "actual_revenue": 28412.84,
       "target_units": 731,
       "actual_units": 449,
-      "projected_revenue": 46357.8
+      "projected_revenue": 44039.9
     },
     {
       "region": "MH US",
@@ -21,7 +21,7 @@
       "actual_revenue": 236819.05,
       "target_units": 4438,
       "actual_units": 2760,
-      "projected_revenue": 386388.98
+      "projected_revenue": 367069.53
     }
   ],
   "channels": [
@@ -32,7 +32,7 @@
       "target_revenue": 351957.7,
       "actual_units": 2557,
       "actual_revenue": 220055.11,
-      "projected_revenue": 359037.28,
+      "projected_revenue": 341085.42,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -3086,7 +3086,7 @@
       "target_revenue": 20178.46,
       "actual_units": 155,
       "actual_revenue": 12092.23,
-      "projected_revenue": 19729.43,
+      "projected_revenue": 18742.96,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -3350,7 +3350,7 @@
       "target_revenue": 4000.0,
       "actual_units": 6,
       "actual_revenue": 509.94,
-      "projected_revenue": 832.01,
+      "projected_revenue": 790.41,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "channel_only",
@@ -3384,7 +3384,7 @@
       "target_revenue": 0.0,
       "actual_units": 42,
       "actual_revenue": 4161.77,
-      "projected_revenue": 6790.26,
+      "projected_revenue": 6450.74,
       "has_actual_file": true,
       "has_target_data": false,
       "target_source": "none",
@@ -3648,7 +3648,7 @@
       "target_revenue": 3783.58,
       "actual_units": 88,
       "actual_revenue": 3745.37,
-      "projected_revenue": 6110.87,
+      "projected_revenue": 5805.32,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -4392,7 +4392,7 @@
       "target_revenue": 14329.49,
       "actual_units": 102,
       "actual_revenue": 7249.12,
-      "projected_revenue": 11827.51,
+      "projected_revenue": 11236.14,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -5256,7 +5256,7 @@
       "target_revenue": 18943.3,
       "actual_units": 160,
       "actual_revenue": 10662.51,
-      "projected_revenue": 17396.73,
+      "projected_revenue": 16526.89,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -6170,7 +6170,7 @@
       "target_revenue": 7694.88,
       "actual_units": 99,
       "actual_revenue": 6755.84,
-      "projected_revenue": 11022.69,
+      "projected_revenue": 10471.55,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
