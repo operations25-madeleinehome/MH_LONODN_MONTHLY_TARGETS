@@ -1,6 +1,11 @@
 {
   "months": [
     {
+      "year": 2027,
+      "month": 1,
+      "label": "January 2027"
+    },
+    {
       "year": 2026,
       "month": 12,
       "label": "December 2026"
