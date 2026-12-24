@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T15:02:05",
+  "generated_at": "2026-12-24T06:32:46",
   "month": 12,
   "year": 2026,
   "month_label": "December 2026",
-  "days_elapsed": 23,
-  "days_completed": 22,
+  "days_elapsed": 24,
+  "days_completed": 23,
   "days_in_month": 31,
   "regions": [
     {
       "region": "MH EU",
       "target_revenue": 44751.25,
-      "actual_revenue": 35276.97,
+      "actual_revenue": 35655.39,
       "target_units": 731,
-      "actual_units": 557,
-      "projected_revenue": 47547.22
+      "actual_units": 565,
+      "projected_revenue": 46054.88
     },
     {
       "region": "MH US",
       "target_revenue": 376136.16,
-      "actual_revenue": 282108.69,
+      "actual_revenue": 287353.24,
       "target_units": 4438,
-      "actual_units": 3312,
-      "projected_revenue": 380233.45
+      "actual_units": 3381,
+      "projected_revenue": 371164.59
     }
   ],
   "channels": [
@@ -30,9 +30,9 @@
       "region": "MH US",
       "target_units": 4180,
       "target_revenue": 351957.7,
-      "actual_units": 3074,
-      "actual_revenue": 262465.99,
-      "projected_revenue": 353758.51,
+      "actual_units": 3139,
+      "actual_revenue": 267439.58,
+      "projected_revenue": 345442.79,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -133,8 +133,8 @@
           "listing_name": "Rombass Bar Stool",
           "target_units": 56,
           "target_revenue": 3688.27,
-          "actual_units": 28,
-          "actual_revenue": 1508.6,
+          "actual_units": 33,
+          "actual_revenue": 1770.1,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/91/bc/86/64/6486bc91d77fdf741e323e64/MH-BS-940 - Floor_Wall Set.jpg"
         },
         {
@@ -223,8 +223,8 @@
           "listing_name": "Hattie Desk",
           "target_units": 10,
           "target_revenue": 2340.99,
-          "actual_units": 5,
-          "actual_revenue": 1287.55,
+          "actual_units": 6,
+          "actual_revenue": 1545.06,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/63/fb/ad/67/67adfb632b0f33140839bc22/MH-DS-19025 - 3_4th Right Set.jpg"
         },
         {
@@ -273,8 +273,8 @@
           "listing_name": "Rhonda Desk",
           "target_units": 11,
           "target_revenue": 3464.9,
-          "actual_units": 2,
-          "actual_revenue": 689.48,
+          "actual_units": 3,
+          "actual_revenue": 1034.22,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/2b/83/95/68/6895832b5c02c2732bb7b063/MH-DS-19031 - Floor_Wall Set.jpg"
         },
         {
@@ -303,8 +303,8 @@
           "listing_name": "Lassi Medallion Hand Carved",
           "target_units": 40,
           "target_revenue": 1141.76,
-          "actual_units": 40,
-          "actual_revenue": 933.6,
+          "actual_units": 41,
+          "actual_revenue": 956.79,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/83/86/94/62/62948683729f3c50497761c5/MH-MD-13007WT - Floor_Wall Set.jpg"
         },
         {
@@ -593,8 +593,8 @@
           "listing_name": "Marly Wall Mounted Shelf",
           "target_units": 14,
           "target_revenue": 504.0,
-          "actual_units": 13,
-          "actual_revenue": 510.84,
+          "actual_units": 14,
+          "actual_revenue": 548.46,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/76/4c/87/67/67874c76376de9165a96f634/MH-ST-107GD - 3_4th Right Set.jpg"
         },
         {
@@ -603,8 +603,8 @@
           "listing_name": "Phantom Wall Mounted Shelf",
           "target_units": 24,
           "target_revenue": 1651.1,
-          "actual_units": 4,
-          "actual_revenue": 233.14,
+          "actual_units": 6,
+          "actual_revenue": 351.62,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/91/63/5a/63/635a6391a4070baae1acee74/MH-ST-149 - Color Variation Set.jpg"
         },
         {
@@ -643,8 +643,8 @@
           "listing_name": "Billy Wall Mounted Shelf 24\"",
           "target_units": 32,
           "target_revenue": 893.09,
-          "actual_units": 34,
-          "actual_revenue": 941.07,
+          "actual_units": 36,
+          "actual_revenue": 995.37,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/84/08/28/63/63280884326c0b29ef67c237/MH-ST-327 - Color Variation Set.jpg"
         },
         {
@@ -743,8 +743,8 @@
           "listing_name": "Hutch set of 2 - 24\"",
           "target_units": 40,
           "target_revenue": 2032.92,
-          "actual_units": 47,
-          "actual_revenue": 2166.99,
+          "actual_units": 48,
+          "actual_revenue": 2212.17,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/03/09/22/66/6622090302c50decdb957d7e/MH-ST-351 - 3_4th Right Set.jpg"
         },
         {
@@ -773,8 +773,8 @@
           "listing_name": "Force Set of 3 - 36\"",
           "target_units": 20,
           "target_revenue": 1209.06,
-          "actual_units": 17,
-          "actual_revenue": 970.54,
+          "actual_units": 18,
+          "actual_revenue": 1027.63,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/46/1f/33/66/66331f465eb3757d9274716e/MH-ST-354 - 3_4th Right Set.jpg"
         },
         {
@@ -803,8 +803,8 @@
           "listing_name": "Dale set of 4",
           "target_units": 96,
           "target_revenue": 6651.94,
-          "actual_units": 87,
-          "actual_revenue": 6077.74,
+          "actual_units": 89,
+          "actual_revenue": 6224.02,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/31/d4/31/66/6631d431a5cee699eb127dd7/MH-ST-362 - Floor_Wall Set.jpg"
         },
         {
@@ -843,8 +843,8 @@
           "listing_name": "Penny set of 2 - 36\"",
           "target_units": 40,
           "target_revenue": 2407.32,
-          "actual_units": 45,
-          "actual_revenue": 2452.24,
+          "actual_units": 47,
+          "actual_revenue": 2569.26,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/e4/79/17/66/661779e4692e72d7a973b5ea/MH-ST-374 - 3_4th Right Set.jpg"
         },
         {
@@ -853,8 +853,8 @@
           "listing_name": "Phantom Wall Mounted Shelf",
           "target_units": 20,
           "target_revenue": 1381.32,
-          "actual_units": 10,
-          "actual_revenue": 719.79,
+          "actual_units": 12,
+          "actual_revenue": 865.59,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/19/64/5a/63/635a64198e7208840f74d37a/MH-ST-375 - Color Variation Set.jpg"
         },
         {
@@ -893,8 +893,8 @@
           "listing_name": "Oliver Wall Mounted Shelf",
           "target_units": 52,
           "target_revenue": 3514.21,
-          "actual_units": 29,
-          "actual_revenue": 1912.06,
+          "actual_units": 30,
+          "actual_revenue": 1978.51,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/7b/0b/79/66/66790b7b6228cbd7c25ae306/MH-ST-393 - Floor and Wall Set.jpg"
         },
         {
@@ -1088,6 +1088,16 @@
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/94/8a/15/69/69158a940644c0a7e193cae6/MH-ST-419 - Floor_Wall Set.jpg"
         },
         {
+          "sku": "MH-ST-420",
+          "category": "Wall Mounted Shelves",
+          "listing_name": "Ancona Shelf Single Tier",
+          "target_units": 0,
+          "target_revenue": 0.0,
+          "actual_units": 2,
+          "actual_revenue": 91.06,
+          "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/95/0a/03/69/69030a95231aba28f6937c33/MH-ST-420 - Front Set.jpg"
+        },
+        {
           "sku": "MH-ST-421",
           "category": "Wall Mounted Shelves",
           "listing_name": "Ancona Shelf Single Tier",
@@ -1263,8 +1273,8 @@
           "listing_name": "Hamish Wall Mounted Shelf 24\"",
           "target_units": 4,
           "target_revenue": 115.16,
-          "actual_units": 2,
-          "actual_revenue": 57.58,
+          "actual_units": 3,
+          "actual_revenue": 86.37,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/5c/1d/04/6a/6a041d5cfbcf04ee5223025a/MH-ST-441 - Floor_Wall Set.jpg"
         },
         {
@@ -1413,8 +1423,8 @@
           "listing_name": "Tora End Table Small",
           "target_units": 40,
           "target_revenue": 1260.36,
-          "actual_units": 45,
-          "actual_revenue": 1367.34,
+          "actual_units": 46,
+          "actual_revenue": 1398.85,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/9d/24/8c/65/658c249d8eaab81f922941ea/MH-TB-21066 - All Variation Set.jpg"
         },
         {
@@ -1433,8 +1443,8 @@
           "listing_name": "Tora End Table Large",
           "target_units": 32,
           "target_revenue": 1181.38,
-          "actual_units": 18,
-          "actual_revenue": 647.91,
+          "actual_units": 19,
+          "actual_revenue": 684.83,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/68/cb/33/63/6333cb68cfa459f71386479f/MH-TB-21068 - Floor_Wall Set.jpg"
         },
         {
@@ -1493,8 +1503,8 @@
           "listing_name": "Judy End Table",
           "target_units": 80,
           "target_revenue": 2935.44,
-          "actual_units": 52,
-          "actual_revenue": 1917.8,
+          "actual_units": 54,
+          "actual_revenue": 1993.22,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/a9/2c/55/68/68552ca9675ff7d5ccadf2b1/MH-TB-21077 - Zoomed In Set_t2lmmn.jpg"
         },
         {
@@ -1503,8 +1513,8 @@
           "listing_name": "Judy End Table",
           "target_units": 32,
           "target_revenue": 1161.5,
-          "actual_units": 17,
-          "actual_revenue": 635.17,
+          "actual_units": 18,
+          "actual_revenue": 672.48,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/11/40/55/68/68554011675ff7d5ccadf5d0/MH-TB-21078 - Floor_Wall Set_ou24wx.jpg"
         },
         {
@@ -1513,8 +1523,8 @@
           "listing_name": "Idris Nightstand",
           "target_units": 20,
           "target_revenue": 2101.68,
-          "actual_units": 14,
-          "actual_revenue": 1484.4,
+          "actual_units": 16,
+          "actual_revenue": 1687.56,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/db/60/16/67/671660dbf1c070a3d88e41b0/MH-TB-21082 - Floor_Wall Set.jpg"
         },
         {
@@ -1543,8 +1553,8 @@
           "listing_name": "Marcel Coffee Table",
           "target_units": 48,
           "target_revenue": 8207.57,
-          "actual_units": 44,
-          "actual_revenue": 7921.14,
+          "actual_units": 46,
+          "actual_revenue": 8276.8,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/b7/45/3f/65/653f45b75014ba689e932566/MH-TB-21085 - All Variation Set.jpg"
         },
         {
@@ -1553,8 +1563,8 @@
           "listing_name": "Campbell End Table",
           "target_units": 0,
           "target_revenue": 0.0,
-          "actual_units": 16,
-          "actual_revenue": 1145.33,
+          "actual_units": 18,
+          "actual_revenue": 1286.24,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/a0/a3/38/65/6538a3a09aa4901fd70cfbe8/MH-TB-21086 - All Variation Set.jpg"
         },
         {
@@ -1573,8 +1583,8 @@
           "listing_name": "Ellis End Table",
           "target_units": 112,
           "target_revenue": 6954.19,
-          "actual_units": 148,
-          "actual_revenue": 10466.56,
+          "actual_units": 149,
+          "actual_revenue": 10540.8,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/e1/ff/23/65/6523ffe1b6815c33d11057ab/MH-TB-21088 - All Variation Set.jpg"
         },
         {
@@ -1583,8 +1593,8 @@
           "listing_name": "Ellis End Table",
           "target_units": 24,
           "target_revenue": 1450.22,
-          "actual_units": 25,
-          "actual_revenue": 1582.87,
+          "actual_units": 26,
+          "actual_revenue": 1647.32,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/6d/00/24/65/6524006d4c311df85c1abddd/MH-TB-21089 - All Variation Set.jpg"
         },
         {
@@ -1673,8 +1683,8 @@
           "listing_name": "Ancona Media Unit",
           "target_units": 1,
           "target_revenue": 221.39,
-          "actual_units": 0,
-          "actual_revenue": 0.0,
+          "actual_units": 1,
+          "actual_revenue": 236.15,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/b0/8c/87/66/66878cb06efb163f54728a67/MH-TB-21114 - 3_4th Right Set.jpg"
         },
         {
@@ -1753,8 +1763,8 @@
           "listing_name": "Vita End Table",
           "target_units": 32,
           "target_revenue": 2418.91,
-          "actual_units": 17,
-          "actual_revenue": 1403.55,
+          "actual_units": 19,
+          "actual_revenue": 1565.69,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/a6/a2/cd/66/66cda2a61e23ce276ad3a204/MH-TB-21132 - Floor_Wall Set.jpg"
         },
         {
@@ -1773,8 +1783,8 @@
           "listing_name": "Duchie End Table",
           "target_units": 24,
           "target_revenue": 1686.53,
-          "actual_units": 10,
-          "actual_revenue": 703.48,
+          "actual_units": 13,
+          "actual_revenue": 916.63,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/cc/07/d8/66/66d807cc96e0c8e67be7d3e3/MH-TB-21134 - Floor_Wall Set.jpg"
         },
         {
@@ -1943,8 +1953,8 @@
           "listing_name": "Marli Coffee Table",
           "target_units": 10,
           "target_revenue": 2420.91,
-          "actual_units": 6,
-          "actual_revenue": 1557.12,
+          "actual_units": 7,
+          "actual_revenue": 1823.42,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/27/73/03/67/670373271b8070aaa9bd28b0/MH-TB-21165 - Floor_Wall Set.jpg"
         },
         {
@@ -2053,8 +2063,8 @@
           "listing_name": "Viera End Table",
           "target_units": 32,
           "target_revenue": 2283.55,
-          "actual_units": 14,
-          "actual_revenue": 1012.54,
+          "actual_units": 15,
+          "actual_revenue": 1082.97,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/34/86/eb/67/67eb86349051282a25ae7c9d/MH-TB-21196 - Floor_Wall Set.jpg"
         },
         {
@@ -2123,8 +2133,8 @@
           "listing_name": "Warwick Console Table",
           "target_units": 6,
           "target_revenue": 1472.26,
-          "actual_units": 2,
-          "actual_revenue": 441.68,
+          "actual_units": 3,
+          "actual_revenue": 662.52,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/9e/98/78/68/6878989e2e45f9981cd07eda/MH-TB-21203 - Zoomed In Set.jpg"
         },
         {
@@ -2143,8 +2153,8 @@
           "listing_name": "Lori Coffee Table",
           "target_units": 4,
           "target_revenue": 359.98,
-          "actual_units": 4,
-          "actual_revenue": 503.96,
+          "actual_units": 5,
+          "actual_revenue": 618.7,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/88/a2/df/68/68dfa28861c989e73a3c1bab/MH-TB-21205 - Floor_Wall Set.jpg"
         },
         {
@@ -2343,8 +2353,8 @@
           "listing_name": "Nora End Table",
           "target_units": 40,
           "target_revenue": 2627.64,
-          "actual_units": 39,
-          "actual_revenue": 2864.01,
+          "actual_units": 41,
+          "actual_revenue": 3012.49,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/ec/54/03/69/690354ec231aba28f693865d/MH-TB-21238 - 3_4th Right Set (Zoomed In).jpg"
         },
         {
@@ -2353,8 +2363,8 @@
           "listing_name": "Ivy End Table",
           "target_units": 40,
           "target_revenue": 2555.64,
-          "actual_units": 29,
-          "actual_revenue": 1980.58,
+          "actual_units": 30,
+          "actual_revenue": 2050.51,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/9b/2a/17/69/69172a9b12b76b562481975a/MH-TB-21239 - 3_4th Right Set (Zoomed In).jpg"
         },
         {
@@ -2893,8 +2903,8 @@
           "listing_name": "Marcel Coffee Table",
           "target_units": 2,
           "target_revenue": 341.98,
-          "actual_units": 5,
-          "actual_revenue": 893.43,
+          "actual_units": 6,
+          "actual_revenue": 1073.92,
           "image_url": "https://plytix-files.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/1d/3d/88/6a/6a883d1d147fc50d97e563ce/MH-TB-21318 - Zoomed In Set.jpg"
         },
         {
@@ -2933,8 +2943,8 @@
           "listing_name": "Chervey Tri Pin Side Table Small",
           "target_units": 56,
           "target_revenue": 1999.37,
-          "actual_units": 22,
-          "actual_revenue": 800.16,
+          "actual_units": 23,
+          "actual_revenue": 836.85,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/5c/da/e0/62/62e0da5c530023baaa1249d1/MH-TB-819 - Color Variations Set.jpg"
         },
         {
@@ -2963,8 +2973,8 @@
           "listing_name": "Armstrong End Table Small",
           "target_units": 224,
           "target_revenue": 7408.8,
-          "actual_units": 123,
-          "actual_revenue": 3819.06,
+          "actual_units": 125,
+          "actual_revenue": 3879.98,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/d4/95/82/65/658295d4250e8945cf7ab032/MH-TB-874 - All Variation Set.jpg"
         },
         {
@@ -2993,8 +3003,8 @@
           "listing_name": "Armstrong End Table Large",
           "target_units": 64,
           "target_revenue": 2342.02,
-          "actual_units": 46,
-          "actual_revenue": 1639.76,
+          "actual_units": 47,
+          "actual_revenue": 1678.39,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/87/96/82/65/658296875f6223ed7ed2cb41/MH-TB-877 - All Variation Set.jpg"
         },
         {
@@ -3033,8 +3043,8 @@
           "listing_name": "Chervey Tri Pin Side Table Small",
           "target_units": 40,
           "target_revenue": 1414.08,
-          "actual_units": 15,
-          "actual_revenue": 535.42,
+          "actual_units": 18,
+          "actual_revenue": 644.42,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/35/dd/e0/62/62e0dd3533927e49dbf351da/MH-TB-895 - Color Variations Set.jpg"
         },
         {
@@ -3043,8 +3053,8 @@
           "listing_name": "Chervey Tri Pin Side Table Small",
           "target_units": 152,
           "target_revenue": 5674.46,
-          "actual_units": 63,
-          "actual_revenue": 2488.41,
+          "actual_units": 69,
+          "actual_revenue": 2719.52,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/9e/27/81/65/6581279e89f59f74cfc1daac/MH-TB-896 - All Variation Set.jpg"
         },
         {
@@ -3124,9 +3134,9 @@
       "region": "MH US",
       "target_units": 258,
       "target_revenue": 20178.46,
-      "actual_units": 181,
-      "actual_revenue": 14344.3,
-      "projected_revenue": 19333.62,
+      "actual_units": 183,
+      "actual_revenue": 14516.28,
+      "projected_revenue": 18750.19,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -3227,8 +3237,8 @@
           "listing_name": "Ellis End Table",
           "target_units": 8,
           "target_revenue": 959.92,
-          "actual_units": 18,
-          "actual_revenue": 1895.84,
+          "actual_units": 19,
+          "actual_revenue": 2015.83,
           "image_url": null
         },
         {
@@ -3287,8 +3297,8 @@
           "listing_name": "Jasmine End Table",
           "target_units": 12,
           "target_revenue": 659.88,
-          "actual_units": 17,
-          "actual_revenue": 882.83,
+          "actual_units": 18,
+          "actual_revenue": 934.82,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/36/0d/a9/69/69a90d3611a26afc52e1ef52/MH-TB-21273 - Zoomed Out Set.jpg"
         },
         {
@@ -3390,7 +3400,7 @@
       "target_revenue": 4000.0,
       "actual_units": 10,
       "actual_revenue": 797.9,
-      "projected_revenue": 1075.43,
+      "projected_revenue": 1030.62,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "channel_only",
@@ -3442,9 +3452,9 @@
       "region": "MH US",
       "target_units": 0,
       "target_revenue": 0.0,
-      "actual_units": 47,
-      "actual_revenue": 4500.5,
-      "projected_revenue": 6065.89,
+      "actual_units": 49,
+      "actual_revenue": 4599.48,
+      "projected_revenue": 5940.99,
       "has_actual_file": true,
       "has_target_data": false,
       "target_source": "none",
@@ -3505,8 +3515,8 @@
           "listing_name": "Marly Wall Mounted Shelf",
           "target_units": 0,
           "target_revenue": 0.0,
-          "actual_units": 2,
-          "actual_revenue": 70.99,
+          "actual_units": 3,
+          "actual_revenue": 109.98,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/76/4c/87/67/67874c76376de9165a96f634/MH-ST-107GD - 3_4th Right Set.jpg"
         },
         {
@@ -3555,8 +3565,8 @@
           "listing_name": "Tora End Table Small",
           "target_units": 0,
           "target_revenue": 0.0,
-          "actual_units": 1,
-          "actual_revenue": 59.99,
+          "actual_units": 2,
+          "actual_revenue": 119.98,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/9d/24/8c/65/658c249d8eaab81f922941ea/MH-TB-21066 - All Variation Set.jpg"
         },
         {
@@ -3746,9 +3756,9 @@
       "region": "MH EU",
       "target_units": 90,
       "target_revenue": 3783.58,
-      "actual_units": 113,
-      "actual_revenue": 4861.54,
-      "projected_revenue": 6552.51,
+      "actual_units": 117,
+      "actual_revenue": 5002.24,
+      "projected_revenue": 6461.23,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -3999,8 +4009,8 @@
           "listing_name": "Tora End Table Small",
           "target_units": 2,
           "target_revenue": 50.4,
-          "actual_units": 1,
-          "actual_revenue": 32.2,
+          "actual_units": 2,
+          "actual_revenue": 59.57,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/9d/24/8c/65/658c249d8eaab81f922941ea/MH-TB-21066 - All Variation Set.jpg"
         },
         {
@@ -4089,8 +4099,8 @@
           "listing_name": "Ellis End Table",
           "target_units": 3,
           "target_revenue": 129.6,
-          "actual_units": 6,
-          "actual_revenue": 309.12,
+          "actual_units": 8,
+          "actual_revenue": 394.68,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/e1/ff/23/65/6523ffe1b6815c33d11057ab/MH-TB-21088 - All Variation Set.jpg"
         },
         {
@@ -4429,8 +4439,8 @@
           "listing_name": "Armstrong End Table Small",
           "target_units": 2,
           "target_revenue": 49.25,
-          "actual_units": 11,
-          "actual_revenue": 341.66,
+          "actual_units": 12,
+          "actual_revenue": 369.43,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/d2/05/7e/63/637e05d22c0c4142ad2d0ae4/MH-TB-873 - Zoomed In Set.jpg"
         },
         {
@@ -4500,9 +4510,9 @@
       "region": "MH EU",
       "target_units": 236,
       "target_revenue": 14329.49,
-      "actual_units": 118,
-      "actual_revenue": 8429.36,
-      "projected_revenue": 11361.31,
+      "actual_units": 120,
+      "actual_revenue": 8540.6,
+      "projected_revenue": 11031.61,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -4713,8 +4723,8 @@
           "listing_name": "Arlo Floating Shelf",
           "target_units": 1,
           "target_revenue": 62.69,
-          "actual_units": 0,
-          "actual_revenue": 0.0,
+          "actual_units": 1,
+          "actual_revenue": 62.09,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/32/9b/15/69/69159b328c129a1b2220d12e/MH-ST-418 - Floor_Wall Set.jpg"
         },
         {
@@ -5213,8 +5223,8 @@
           "listing_name": "Alina End Table",
           "target_units": 5,
           "target_revenue": 299.2,
-          "actual_units": 1,
-          "actual_revenue": 50.59,
+          "actual_units": 2,
+          "actual_revenue": 99.74,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/49/3e/a1/69/69a13e49b063cf97b22338c5/MH-TB-21270 - Floor_Wall Set.jpg"
         },
         {
@@ -5364,9 +5374,9 @@
       "region": "MH EU",
       "target_units": 287,
       "target_revenue": 18943.3,
-      "actual_units": 211,
-      "actual_revenue": 14130.51,
-      "projected_revenue": 19045.47,
+      "actual_units": 213,
+      "actual_revenue": 14256.99,
+      "projected_revenue": 18415.28,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
@@ -6197,8 +6207,8 @@
           "listing_name": "Chervey Tri Pin Side Table Small",
           "target_units": 16,
           "target_revenue": 815.84,
-          "actual_units": 12,
-          "actual_revenue": 745.08,
+          "actual_units": 14,
+          "actual_revenue": 871.56,
           "image_url": "https://files.plytix.com/api/v1.1/file/public_files/pim/assets/86/94/b0/61/61b09486e3ec7695c3062107/images/5c/da/e0/62/62e0da5c530023baaa1249d1/MH-TB-819 - Color Variations Set.jpg"
         },
         {
@@ -6280,7 +6290,7 @@
       "target_revenue": 7694.88,
       "actual_units": 115,
       "actual_revenue": 7855.56,
-      "projected_revenue": 10587.93,
+      "projected_revenue": 10146.76,
       "has_actual_file": true,
       "has_target_data": true,
       "target_source": "sku",
